@@ -19,7 +19,7 @@ A **Retrieval-Augmented Generation (RAG)** system that connects to PostgreSQL an
 | **Dynamic SQL Generation** | Context-aware SQL based on user questions | `backend/rag_engine.py` |
 | **Edge Case Handling** | Comprehensive error handling and validation | `backend/rag_engine.py`, `backend/utils.py` |
 | **Working RAG Pipeline** | Complete end-to-end system | All backend files |
-| **Documentation** | Comprehensive setup and usage guides | This README |
+| **Documentation** | Comprehensive setup and usage guides | This READMEe |
 | **Clean Code** | Well-commented, modular architecture | All files |
 
 ## 🏗️ Architecture Overview
@@ -415,3 +415,4 @@ The system demonstrates advanced understanding of RAG principles, database integ
 **Database**: Supabase (PostgreSQL)
 **AI Model**: GPT-4o-mini via OpenAI API
 **Framework**: LangChain for RAG implementation
+
